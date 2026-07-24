@@ -97,3 +97,18 @@ def inference(text):
 output = inference("Bệnh nhân nam 45 tuổi đến Bệnh viện Chợ Rẫy khám do đau gắt vùng thượng vị và buồn nôn sau khi ăn hải sản vào tối qua, hiện được chỉ định chụp CT ổ bụng và dùng Omeprazole 20mg")
 for k, v in output.items():
     print(f"{k}: {v}")
+
+# OCCUPATION: ['Bệnh_nhân']
+# GENDER: ['nam']
+# AGE: ['45 tuổi']
+# 0: ['đến', 'do', 'và', 'sau khi ăn', ',', 'được', 'và']
+# LOCATION: ['Bệnh_viện']
+# ORGANIZATION: ['Chợ_Rẫy']
+# DIAGNOSTICS: ['khám', 'chụp']
+# DISEASESYMTOM: ['đau gắt', 'buồn_nôn']
+# ORGAN: ['vùng thượng_vị', 'ổ_bụng']
+# FOODDRINK: ['hải_sản']
+# DATETIME: ['vào tối_qua', 'hiện']
+# PREVENTIVEMED: ['chỉ_định']
+# MEDDEVICETECHNIQUE: ['CT']
+# TREATMENT: ['dùng']
