@@ -1,0 +1,5 @@
+py_vncorenlp
+transformers
+torch
+numpy
+onnxruntime
